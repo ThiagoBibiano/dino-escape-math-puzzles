@@ -132,6 +132,9 @@ Objetivo: **acertar por chute não abre a porta e não conta como aprendizagem.*
 
 - Cada instância declara `guessChance(instance)`: a probabilidade de acertar com uma resposta aleatória válida.
   **Exigência: ≤ 0,05**, verificada por teste de propriedade com 500 sementes.
+- "Resposta válida" é qualquer resposta que a **entrada aceita**, e não só as plausíveis. Por isso a entrada precisa
+  ser larga. Em "fatos até 10", um numpad que só aceita de 0 a 10 dá chance de 1/11 ≈ 9% e **reprova**; aceitando de
+  0 a 20 (ou dois dígitos), passa. Chutes "perto da resposta" são tratados pela camada das tentativas (§4.2).
 - Prefira **resposta construída** (montar com blocos, girar rodas, arrastar moedas) a escolher entre opções.
 - Múltipla escolha isolada com menos de 20 opções é **proibida**. Ela só é permitida quando combinada com outra coisa:
   - **Chave dupla:** duas representações que precisam concordar. A chance de chute é o produto das duas.
