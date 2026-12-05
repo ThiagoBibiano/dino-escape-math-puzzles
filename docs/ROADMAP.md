@@ -10,6 +10,8 @@ Pronto do [AGENTS.md](../AGENTS.md).
 - 2026-12-04 — Decidido: Android + notebook com palco escalado (ADR-010); voz feminina gerada com Kokoro `pf_dora` no MVP (ADR-009).
 - 2026-12-04 — Revisão pedagógica com fontes (PEDAGOGIA §9): bônus por persistência removido, pausa ativa de 2–3 min, alvo de acerto 80–85%, mecânicas `number-line-estimate` e `pose-for-bob` adicionadas ao catálogo.
 - 2026-12-04 — **M0-1 concluído** (branch `m0-1-fundacao`): Vite 8 + React 19 + TS 7 strict + Biome + Vitest + Playwright (tablet, notebook, Firefox no CI) + workflow de CI. Tudo verde localmente; o CI só roda depois que o repositório estiver no GitHub. Próximo: M0-2.
+- 2026-12-04 — Companheiro renomeado para **Bob** (nome fixo, para a narração poder falá-lo).
+- 2026-12-04 — **M0-2 concluído** (branch `m0-2-rng-tipos`): `src/engine/rng.ts` (mulberry32, idêntico à referência em 70 mil valores) + contrato `src/mechanics/types.ts` (a ordem da escada de dicas e os códigos BNCC são checados pelo tipo) + mecânica de exemplo testada com 500 sementes. 17 testes verdes. Próximo: M0-3.
 
 ## M0 — Fundação técnica
 

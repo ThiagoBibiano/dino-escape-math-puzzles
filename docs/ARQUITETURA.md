@@ -40,6 +40,7 @@ src/
     audio/             # sfx, música, narração (voiceLine por id + números dinâmicos)
     rng.ts             # RNG com semente (mulberry32): instâncias reproduzíveis
   mechanics/
+    types.ts           # contrato: MechanicDef, HintLadder, GuidedStep, SkillId, GUESS_CHANCE_LIMIT
     <id>/              # uma pasta por mecânica (ver §4)
     registry.ts        # registro: id → definição (gerado pelo script new:mechanic)
   manipulatives/       # blocks, lockWheels, numpad, numberLine, tenFrame, coins, clock, calendar, grid, ruler, chart, dragSlots
@@ -77,23 +78,28 @@ RoomScene (lê room.json) ──► hotspot tocado ──► PuzzleRunner(mechan
 
 ## 4. Contrato de mecânica
 
+A fonte de verdade é [src/mechanics/types.ts](../src/mechanics/types.ts). Resumo:
+
 ```ts
-// src/mechanics/types.ts (resumo)
-export interface MechanicDef<P, I, A> {
-  id: string;                                   // kebab-case, igual ao nome da pasta
-  skills: SkillId[];                            // ex.: ["EF02MA01", "EF02MA04"]
-  params: z.ZodType<P>;                         // parâmetros aceitos (validados no room.json)
-  levels: Record<1 | 2 | 3 | 4 | 5, P>;         // trajetória de dificuldade
-  generate(rng: Rng, p: P): I;                  // PURA. Sem DOM, sem Math.random
-  check(i: I, a: A): boolean;                   // PURA
-  diagnose?(i: I, a: A): MisconceptionId | undefined;
-  guessChance(i: I): number;                    // contrato: ≤ 0.05
-  expectedTimeMs(i: I): number;                 // base para detectar chute
-  hints(i: I): [Hint, Hint, Hint, Hint];        // degraus 1–4 (o 5 é o guided)
-  guided(i: I): GuidedStep[];                   // passos do Modo Pensar (cada passo é um mini-check)
-  View: React.FC<MechanicViewProps<I, A>>;      // só desenha e emite onAnswer(a) / onAction()
-}
+defineMechanic<P, I, A>({
+  id,                          // kebab-case, igual ao nome da pasta
+  skills,                      // SkillId: "EF02MA06" ou "EF02MA06.add-regroup" (anos iniciais, EF01–EF05)
+  params,                      // z.ZodType<P>: valida o nível + os ajustes do room.json
+  levels,                      // Record<1..5, P>: trajetória de dificuldade
+  generate(rng, params),       // PURA: sem DOM, sem Math.random
+  check(instance, answer),     // PURA
+  diagnose?(instance, answer), // → id de erro comum (CURRICULO §3)
+  guessChance(instance),       // contrato: ≤ GUESS_CHANCE_LIMIT (0,05)
+  expectedTimeMs(instance),    // base do detector de chute
+  hints(instance, rng),        // HintLadder: [focus, strategy, concrete, example]; o tipo impõe a ordem
+  guided(instance),            // GuidedStep[]: passos do Modo Pensar, sempre com resposta numérica
+  View,                        // FC<MechanicViewProps>: desenha, aplica a dica ativa, emite onAnswer/onAction
+})
 ```
+
+**Reprodutibilidade:** uma instância é sempre recriada a partir de (mecânica, params, semente). O Runner sorteia a
+semente com `randomSeed()` e a guarda no save e na telemetria; `createRng(semente)` faz o resto
+([src/engine/rng.ts](../src/engine/rng.ts)).
 
 **Pasta de uma mecânica** (criada por `npm run new:mechanic <id>`):
 
@@ -107,14 +113,15 @@ src/mechanics/place-value-lock/
   place-value-lock.test.ts
 ```
 
-**Teste obrigatório gerado pelo template** (o agente só ajusta os parâmetros):
+**Teste obrigatório gerado pelo template** (o agente só ajusta os parâmetros). Há um exemplo funcionando em
+[src/mechanics/types.test.ts](../src/mechanics/types.test.ts):
 
 ```ts
-fc.assert(fc.property(fc.integer(), fc.constantFrom(1,2,3,4,5), (seed, lvl) => {
-  const i = def.generate(rng(seed), def.levels[lvl]);
-  expect(def.check(i, solve(i))).toBe(true);        // solucionável
-  expect(def.guessChance(i)).toBeLessThanOrEqual(0.05); // anti-chute
-  expect(def.params.safeParse(def.levels[lvl]).success).toBe(true);
+fc.assert(fc.property(fc.integer(), fc.constantFrom(...LEVELS), (seed, level) => {
+  const instance = def.generate(createRng(seed), def.levels[level]);
+  expect(def.check(instance, solve(instance))).toBe(true);                   // solucionável
+  expect(def.guessChance(instance)).toBeLessThanOrEqual(GUESS_CHANCE_LIMIT); // anti-chute
+  expect(def.params.safeParse(def.levels[level]).success).toBe(true);
 }), { numRuns: 500 });
 ```
 
