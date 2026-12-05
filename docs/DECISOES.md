@@ -63,3 +63,14 @@ Nunca edite uma decisão antiga.
   `.markdownlint.json`). O smoke no Firefox roda sempre no CI e, localmente, só com `E2E_FIREFOX=1`.
 - **Consequência:** diffs de documentação curtos (agentes gastam menos tokens) e `npm run e2e` verde na máquina local.
   Para testar o Firefox localmente, seria preciso uma distro mais nova ou um contêiner.
+
+### ADR-012 — Mecânicas: lógica pura separada da View e registro por pastas
+- **Contexto:** o `validate:content` roda no Node e precisa dos `params` de cada mecânica, mas o Node não carrega
+  `.tsx`. Um `registry.ts` gerado por script também exigiria uma cópia para o Node e poderia ficar desatualizado.
+- **Decisão:** cada mecânica tem `logic.ts` (tudo menos a View, sem React, imports com `.ts`) e `index.ts` (logic +
+  View). O jogo encontra as pastas com `import.meta.glob` (`src/mechanics/registry.ts`) e o Node com `readdir` +
+  `import()` (`tools/mechanic-catalog.ts`); pastas com `_` ficam de fora. O contrato ganha `solve`, e
+  `contract.test.ts` roda o teste anti-chute para toda pasta. O modelo do `new:mechanic` é uma mecânica de verdade
+  (`_template/`), testada no CI.
+- **Consequência:** criar ou apagar uma mecânica é criar ou apagar a pasta; nada para regenerar. Não dá para uma
+  mecânica escapar do teste anti-chute. O registro enxerga as mecânicas com os tipos apagados (`AnyMechanicDef`).

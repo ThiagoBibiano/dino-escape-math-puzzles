@@ -13,6 +13,7 @@ Pronto do [AGENTS.md](../AGENTS.md).
 - 2026-12-04 — Companheiro renomeado para **Bob** (nome fixo, para a narração poder falá-lo).
 - 2026-12-04 — **M0-2 concluído** (branch `m0-2-rng-tipos`): `src/engine/rng.ts` (mulberry32, idêntico à referência em 70 mil valores) + contrato `src/mechanics/types.ts` (a ordem da escada de dicas e os códigos BNCC são checados pelo tipo) + mecânica de exemplo testada com 500 sementes. 17 testes verdes. Próximo: M0-3.
 - 2026-12-05 — **M0-3 concluído** (branch `m0-3-schemas-conteudo`): schemas Zod em `src/content/` + `npm run validate:content` (no `check` e no CI), com exemplo inválido testado; `content/` inicial (23 habilidades BNCC, sem pré-requisitos ainda) e `CREDITOS.md`. O catálogo de mecânicas do validador está vazio até o M0-4 ligar o registro (atenção: o Node não carrega `.tsx`). Próximo: M0-4.
+- 2026-12-05 — **M0-4 concluído** (branch `m0-4-new-mechanic`): `npm run new:mechanic <id>` copia o modelo `src/mechanics/_template/` (mecânica real, testada no CI); registro por pastas + `logic.ts` sem View para o Node (ADR-012); `contract.test.ts` roda o anti-chute (500 sementes) em toda mecânica. `dummy` gerada com testes verdes, reprovada ao forçar chute de 1/11, e apagada. Próximo: M0-5.
 
 ## M0 — Fundação técnica
 

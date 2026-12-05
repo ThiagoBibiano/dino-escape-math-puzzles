@@ -27,12 +27,7 @@ import {
   type World,
   worldSchema,
 } from '../src/content/index.ts';
-
-/**
- * O registro de mecânicas (src/mechanics/registry.ts) chega no M0-4. Até lá nenhuma mecânica está
- * registrada, e uma sala que use qualquer mecânica falha com "mecânica não registrada".
- */
-const REGISTERED_MECHANICS: MechanicCatalog = new Map();
+import { loadMechanicCatalog } from './mechanic-catalog.ts';
 
 const CREDITS_FILE = 'public/assets/CREDITOS.md';
 
@@ -61,10 +56,8 @@ function listDirs(dir: string): string[] {
     .sort();
 }
 
-export function validateContentDir(
-  root: string,
-  mechanics: MechanicCatalog = REGISTERED_MECHANICS,
-): ValidationResult {
+/** `mechanics` vem de loadMechanicCatalog(): as mecânicas de src/mechanics/ deste projeto. */
+export function validateContentDir(root: string, mechanics: MechanicCatalog): ValidationResult {
   setPortugueseMessages();
   const issues: ContentIssue[] = [];
   const fail = (file: string, message: string) => issues.push({ file, path: '', message });
@@ -107,7 +100,8 @@ export function validateContentDir(
   const summary =
     `${worlds.length} mundo(s), ${rooms.length} sala(s), ${skills?.data.length ?? 0} habilidade(s), ` +
     `${Object.keys(lines?.data ?? {}).length} fala(s), ${misconceptions?.data.length ?? 0} erro(s) ` +
-    `comum(ns), ${dinos?.data.length ?? 0} dino(s), ${assets.size} asset(s)`;
+    `comum(ns), ${dinos?.data.length ?? 0} dino(s), ${assets.size} asset(s), ` +
+    `${mechanics.size} mecânica(s)`;
 
   const loadedWorlds = worlds.filter((w) => w !== undefined);
   const loadedRooms = rooms.filter((r) => r !== undefined);
@@ -119,8 +113,13 @@ export function validateContentDir(
   return { issues: validateContent(bundle, env), crossChecked: true, summary };
 }
 
-if (import.meta.main) {
-  const { issues, crossChecked, summary } = validateContentDir(resolve(process.argv[2] ?? '.'));
+async function main() {
+  // As mecânicas são sempre as deste projeto; o argumento só troca a raiz do conteúdo.
+  const mechanics = await loadMechanicCatalog();
+  const { issues, crossChecked, summary } = validateContentDir(
+    resolve(process.argv[2] ?? '.'),
+    mechanics,
+  );
   if (issues.length === 0) {
     console.log(`✔ Conteúdo válido: ${summary}.`);
   } else {
@@ -131,4 +130,11 @@ if (import.meta.main) {
     }
     process.exitCode = 1;
   }
+}
+
+if (import.meta.main) {
+  main().catch((error: unknown) => {
+    console.error(`✖ ${error instanceof Error ? error.message : error}`);
+    process.exitCode = 1;
+  });
 }

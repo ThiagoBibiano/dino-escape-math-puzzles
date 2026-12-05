@@ -57,8 +57,9 @@ Node 26 (`.nvmrc`; rode `nvm use` antes).
 
 - Já existem: `npm run dev` · `npm run check` (typecheck + lint + test + validate:content) · `npm run lint:fix` ·
   `npm run build` · `npm run e2e` (Firefox local só com `E2E_FIREFOX=1`; no CI roda sempre) ·
-  `npm run validate:content` (schemas Zod em `src/content/` + referências cruzadas).
-- Chegam no M0: `npm run new:mechanic <id>` · `npm run voice:manifest` · `npm run voice`.
+  `npm run validate:content` (schemas Zod em `src/content/` + referências cruzadas) ·
+  `npm run new:mechanic <id>` (copia `src/mechanics/_template/`; o registro acha a pasta sozinho).
+- Chegam no M0: `npm run voice:manifest` · `npm run voice`.
 
 ## Definição de Pronto (toda tarefa)
 

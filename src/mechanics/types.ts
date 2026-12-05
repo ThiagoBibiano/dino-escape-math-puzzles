@@ -6,7 +6,7 @@
  */
 import type { FC } from 'react';
 import type { z } from 'zod';
-import type { Rng } from '../engine/rng';
+import type { Rng } from '../engine/rng.ts';
 
 /** Anos escolares aceitos nos códigos BNCC (anos iniciais), o que deixa espaço para crescer além do 2º ano. */
 type BnccYear = '01' | '02' | '03' | '04' | '05';
@@ -89,10 +89,11 @@ export interface MechanicViewProps<I, A> {
 }
 
 /**
- * Definição de uma mecânica: P = parâmetros, I = instância gerada, A = resposta da jogadora.
- * Todas as funções são puras: sem DOM e sem `Math.random` (use o `rng` recebido).
+ * Tudo o que uma mecânica faz sem desenhar: P = parâmetros, I = instância gerada, A = resposta da jogadora.
+ * Todas as funções são puras: sem DOM e sem `Math.random` (use o `rng` recebido). Fica em `logic.ts`, que
+ * o Node também carrega (`npm run validate:content`), por isso não importa React (ADR-012).
  */
-export interface MechanicDef<P, I, A> {
+export interface MechanicLogic<P, I, A> {
   /** kebab-case, igual ao nome da pasta em src/mechanics/. */
   readonly id: string;
   readonly skills: readonly SkillId[];
@@ -102,6 +103,11 @@ export interface MechanicDef<P, I, A> {
   readonly levels: Readonly<Record<Level, P>>;
   readonly generate: (rng: Rng, params: P) => I;
   readonly check: (instance: I, answer: A) => boolean;
+  /**
+   * Uma resposta certa. Alimenta o teste de contrato (src/mechanics/contract.test.ts) e os ganchos de E2E.
+   * Nunca aparece para a jogadora.
+   */
+  readonly solve: (instance: I) => A;
   /** Identifica o erro comum por trás de uma resposta errada, se houver. */
   readonly diagnose?: (instance: I, answer: A) => MisconceptionId | undefined;
   /** Contrato anti-chute: precisa ser ≤ GUESS_CHANCE_LIMIT para toda instância. */
@@ -112,10 +118,28 @@ export interface MechanicDef<P, I, A> {
   readonly hints: (instance: I, rng: Rng) => HintLadder<I>;
   /** Passos do Modo Pensar para esta instância. */
   readonly guided: (instance: I) => readonly GuidedStep[];
+}
+
+/** Definição completa de uma mecânica: a lógica + a View. É o que `index.ts` exporta. */
+export interface MechanicDef<P, I, A> extends MechanicLogic<P, I, A> {
   readonly View: FC<MechanicViewProps<I, A>>;
 }
 
-/** Função identidade que ajuda o TypeScript a inferir P, I e A ao declarar uma mecânica. */
+/**
+ * Mecânica com os tipos apagados, como o registro e o PuzzleRunner a enxergam: a instância e a resposta
+ * só passam de uma função da mesma mecânica para outra.
+ */
+export type AnyMechanicLogic = MechanicLogic<unknown, unknown, unknown>;
+export type AnyMechanicDef = MechanicDef<unknown, unknown, unknown>;
+
+/** Função identidade que ajuda o TypeScript a inferir P, I e A ao declarar a lógica (logic.ts). */
+export function defineMechanicLogic<P, I, A>(
+  logic: MechanicLogic<P, I, A>,
+): MechanicLogic<P, I, A> {
+  return logic;
+}
+
+/** Função identidade que junta a lógica e a View (index.ts). */
 export function defineMechanic<P, I, A>(def: MechanicDef<P, I, A>): MechanicDef<P, I, A> {
   return def;
 }

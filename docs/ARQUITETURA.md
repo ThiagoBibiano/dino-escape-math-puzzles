@@ -40,9 +40,11 @@ src/
     audio/             # sfx, música, narração (voiceLine por id + números dinâmicos)
     rng.ts             # RNG com semente (mulberry32): instâncias reproduzíveis
   mechanics/
-    types.ts           # contrato: MechanicDef, HintLadder, GuidedStep, SkillId, GUESS_CHANCE_LIMIT
+    types.ts           # contrato: MechanicLogic, MechanicDef, HintLadder, GuidedStep, SkillId, GUESS_CHANCE_LIMIT
+    contract.ts        # teste de contrato (500 sementes) aplicado a toda pasta por contract.test.ts
+    _template/         # modelo copiado por new:mechanic; é uma mecânica que funciona, fora do registro
     <id>/              # uma pasta por mecânica (ver §4)
-    registry.ts        # registro: id → definição (gerado pelo script new:mechanic)
+    registry.ts        # registro: id → definição; encontra as pastas sozinho (import.meta.glob, ADR-012)
   manipulatives/       # blocks, lockWheels, numpad, numberLine, tenFrame, coins, clock, calendar, grid, ruler, chart, dragSlots
   ui/                  # design system: Button, SpeechBubble, Panel, Inventory, LockProgress, Bob, tokens.css
   content/             # schemas Zod do conteúdo (fonte dos tipos) + validação cruzada; roda também no Node
@@ -89,6 +91,7 @@ defineMechanic<P, I, A>({
   levels,                      // Record<1..5, P>: trajetória de dificuldade
   generate(rng, params),       // PURA: sem DOM, sem Math.random
   check(instance, answer),     // PURA
+  solve(instance),             // uma resposta certa: teste de contrato e E2E; nunca aparece na tela
   diagnose?(instance, answer), // → id de erro comum (CURRICULO §3)
   guessChance(instance),       // contrato: ≤ GUESS_CHANCE_LIMIT (0,05)
   expectedTimeMs(instance),    // base do detector de chute
@@ -102,29 +105,27 @@ defineMechanic<P, I, A>({
 semente com `randomSeed()` e a guarda no save e na telemetria; `createRng(semente)` faz o resto
 ([src/engine/rng.ts](../src/engine/rng.ts)).
 
-**Pasta de uma mecânica** (criada por `npm run new:mechanic <id>`):
+**Pasta de uma mecânica** (criada por `npm run new:mechanic <id>`, que copia [_template](../src/mechanics/_template/)
+e troca o id; ela já nasce compilando e com testes verdes):
 
 ```
 src/mechanics/place-value-lock/
-  index.ts          # exporta a MechanicDef
-  generate.ts       # gerador + níveis
-  check.ts          # check, diagnose, guessChance
+  generate.ts       # params, níveis e gerador
+  check.ts          # check, solve, diagnose, guessChance, expectedTimeMs
   hints.ts          # escada de dicas + guided
+  logic.ts          # export `logic`: tudo menos a View (o Node carrega daqui; sem React)
   View.tsx          # composição de manipuláveis
-  place-value-lock.test.ts
+  index.ts          # export `mechanic`: logic + View
+  place-value-lock.test.ts   # casos concretos desta mecânica
 ```
 
-**Teste obrigatório gerado pelo template** (o agente só ajusta os parâmetros). Há um exemplo funcionando em
-[src/mechanics/types.test.ts](../src/mechanics/types.test.ts):
+Os arquivos puros importam com a extensão `.ts` (o Biome exige), porque o `validate:content` os carrega direto no
+Node para conferir os `params` das salas. Para apagar uma mecânica, basta apagar a pasta.
 
-```ts
-fc.assert(fc.property(fc.integer(), fc.constantFrom(...LEVELS), (seed, level) => {
-  const instance = def.generate(createRng(seed), def.levels[level]);
-  expect(def.check(instance, solve(instance))).toBe(true);                   // solucionável
-  expect(def.guessChance(instance)).toBeLessThanOrEqual(GUESS_CHANCE_LIMIT); // anti-chute
-  expect(def.params.safeParse(def.levels[level]).success).toBe(true);
-}), { numRuns: 500 });
-```
+**Teste de contrato:** [contract.test.ts](../src/mechanics/contract.test.ts) roda
+[contract.ts](../src/mechanics/contract.ts) com 500 sementes para **toda** pasta, sem precisar de cadastro: params
+válidos nos 5 níveis, mesma semente → mesma instância, `check(solve(i))`, `diagnose` não acusa a resposta certa,
+`0 < guessChance ≤ 0,05`, escada na ordem com exemplo ≠ instância e passos do Modo Pensar com resposta inteira ≥ 0.
 
 A mecânica **não** implementa tentativas, dicas na tela, recompensa, som nem save. Tudo isso é do `PuzzleRunner`.
 Assim as regras pedagógicas ficam num só lugar e mudam de uma vez para todo o jogo.
@@ -222,7 +223,7 @@ Canais separados (voz, efeitos, música), cada um com seu volume. A música abai
 |---|---|---|
 | Nova sala | JSON em `content/worlds/*/rooms/` | Não |
 | Novo mundo | `world.json` + salas + engrenagem | Não |
-| Nova mecânica | `npm run new:mechanic` + ficha no ENIGMAS.md | Não (o registro é gerado) |
+| Nova mecânica | `npm run new:mechanic <id>` + ficha no ENIGMAS.md | Não (o registro encontra a pasta) |
 | Novo manipulável | Componente em `src/manipulatives/` + story de screenshot | Não |
 | Novo erro comum | Entrada em `misconceptions.json` + `diagnose` da mecânica | Não |
 | Novo dino | Entrada em `dinos.json` + arte | Não |

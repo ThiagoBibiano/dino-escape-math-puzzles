@@ -19,6 +19,7 @@
     "test:watch": "vitest",
     "e2e": "playwright test",
     "validate:content": "node tools/validate-content.ts",
+    "new:mechanic": "node tools/new-mechanic.ts",
     "check": "npm run typecheck && npm run lint && npm test && npm run validate:content"
   },
   "dependencies": {

@@ -83,8 +83,8 @@ describe('validate-content', () => {
     ]);
   });
 
-  it('sem o registro, toda mecânica usada aparece como não registrada', () => {
-    const found = validateContentDir(VALID).issues.map(formatIssue);
+  it('mecânica fora do catálogo aparece como não registrada', () => {
+    const found = validateContentDir(VALID, new Map()).issues.map(formatIssue);
     expect(found).toContainEqual(
       `${ROOM} › puzzles[0].mechanic: mecânica não registrada: "sum-dummy"`,
     );

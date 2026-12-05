@@ -7,10 +7,10 @@ import { LEVELS, type Level } from '../mechanics/types.ts';
 import { formatPath, type Report } from './issues.ts';
 import type { Room } from './schemas.ts';
 
-/** O que o validador precisa saber de uma mecânica (um recorte de MechanicDef). */
+/** O que o validador precisa saber de uma mecânica (um recorte de MechanicLogic). */
 export interface MechanicParamsSpec {
   readonly params: z.ZodType;
-  readonly levels: Readonly<Record<Level, object>>;
+  readonly levels: Readonly<Record<Level, unknown>>;
 }
 
 /** Mecânicas registradas: id → params e níveis. */
@@ -27,12 +27,17 @@ const MIN_TARGET_PX = 64;
  */
 export const MAX_ROOM_HOTSPOTS = 7 - 3;
 
-/** Params finais de um enigma: os do nível, sobrescritos campo a campo pelos `params` do room.json. */
+/**
+ * Params finais de um enigma: os do nível, sobrescritos campo a campo pelos `params` do room.json.
+ * O resultado ainda passa pelo schema `params` da mecânica.
+ */
 export function resolveParams(
-  levelParams: object,
+  levelParams: unknown,
   overrides: Readonly<Record<string, unknown>> = {},
-): Record<string, unknown> {
-  return { ...levelParams, ...overrides };
+): unknown {
+  if (Object.keys(overrides).length === 0) return levelParams;
+  const base = typeof levelParams === 'object' && levelParams !== null ? levelParams : {};
+  return { ...base, ...overrides };
 }
 
 export function checkRoom(file: string, room: Room, mechanics: MechanicCatalog, report: Report) {

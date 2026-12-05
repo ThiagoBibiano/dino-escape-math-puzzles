@@ -1,6 +1,6 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
-import { App } from './App';
+import { App } from './App.tsx';
 
 // Smoke test do pipeline: o Vitest compila TSX e o React renderiza no Node, sem DOM.
 describe('App', () => {

@@ -1,6 +1,6 @@
 import fc from 'fast-check';
 import { describe, expect, it } from 'vitest';
-import { createRng, randomSeed } from './rng';
+import { createRng, randomSeed } from './rng.ts';
 
 const take = (seed: number, count: number): number[] => {
   const rng = createRng(seed);
