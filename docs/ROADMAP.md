@@ -8,7 +8,7 @@ Pronto do [AGENTS.md](../AGENTS.md).
 
 - 2026-12-04 — Ideação concluída (este conjunto de docs). Próximo: M0-1.
 - 2026-12-04 — Decidido: Android + notebook com palco escalado (ADR-010); voz feminina gerada com Kokoro `pf_dora` no MVP (ADR-009).
-- 2026-12-04 — Revisão pedagógica com fontes (PEDAGOGIA §9): bônus por persistência removido, pausa ativa de 2–3 min, alvo de acerto 80–85%, mecânicas `number-line-estimate` e `pose-for-tico` adicionadas ao catálogo.
+- 2026-12-04 — Revisão pedagógica com fontes (PEDAGOGIA §9): bônus por persistência removido, pausa ativa de 2–3 min, alvo de acerto 80–85%, mecânicas `number-line-estimate` e `pose-for-bob` adicionadas ao catálogo.
 - 2026-12-04 — **M0-1 concluído** (branch `m0-1-fundacao`): Vite 8 + React 19 + TS 7 strict + Biome + Vitest + Playwright (tablet, notebook, Firefox no CI) + workflow de CI. Tudo verde localmente; o CI só roda depois que o repositório estiver no GitHub. Próximo: M0-2.
 
 ## M0 — Fundação técnica
@@ -35,7 +35,7 @@ O objetivo é ter **um ciclo completo** jogável no tablet: abertura → 3 enigm
 | M1-4 | Mecânica `bone-order` | Teste de propriedade verde (4 itens no mínimo) |
 | M1-5 | Mecânica `stepping-stones` | Teste de propriedade verde |
 | M1-6 | `RoomScene` (hotspots, inventário, progresso de cadeados, porta final via `paramsFrom`) + `bones-01.json` | E2E joga a sala inteira usando os ganchos de teste |
-| M1-7 | Tico (balão + 4 expressões), comemoração ≤ 3 s, ovo chocando, Ninho mínimo com 1 filhote | Screenshot + revisão do guia de falas |
+| M1-7 | Bob (balão + 4 expressões), comemoração ≤ 3 s, ovo chocando, Ninho mínimo com 1 filhote | Screenshot + revisão do guia de falas |
 | M1-8 | Save v1 (progresso + telemetria) + retomar de onde parou | Recarregar a página no meio de um enigma e retomar |
 | M1-9 | Arte e efeitos sonoros provisórios (Kenney + SVG), voz gerada para todas as falas da sala, pronúncia revisada de ouvido, créditos em dia | `validate:content` verde; nenhuma fala cai para a Web Speech |
 | **P1** | **Playtest com a criança** (3 sessões, [PLAYTEST.md](PLAYTEST.md)) | Notas registradas → backlog de ajustes priorizado |
@@ -48,7 +48,7 @@ Foco da semana, export/import). Simulações de jogadoras "fraca", "média" e "f
 
 ## M3 — Mundos 1 e 2 completos
 
-As 5 salas + Sala do Guardião de cada um, com as mecânicas restantes desses mundos e `tico-mistake`. Adição e
+As 5 salas + Sala do Guardião de cada um, com as mecânicas restantes desses mundos e `bob-mistake`. Adição e
 subtração são o maior peso do 2º ano. **Playtest P2.**
 
 ## M4 — Mundos 3 e 4 (padrões, multiplicação) · M5 — Mundos 5 a 8

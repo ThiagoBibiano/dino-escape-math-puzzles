@@ -20,7 +20,7 @@ citado como **WWC 2021**.
 | **Manipuláveis simples, sem enfeite.** Objetos muito detalhados atrapalham o raciocínio | ●●○ McNeil et al. 2009; Kaminski, Sloutsky & Heckler 2008 | Blocos, fichas e ovos sem desenho, de uma cor só. O tema dinossauro fica no **cenário**, não nas peças de contar. Dinheiro realista só para **reconhecer** moedas e cédulas; nos cálculos, fichas simples com o valor escrito |
 | **Reta numérica.** Ela aprende o tamanho relativo dos números. No 2º ano, muitas crianças ainda espremem os números grandes numa reta de 0 a 1000 | ●●● Siegler & Ramani 2008; Siegler & Opfer 2003; Booth & Siegler 2008; WWC 2021 rec. 4 | Mecânicas Ponte de Pedras, Saltos do Dino e **Estimar na Reta** (nova). O mapa do mundo é uma trilha numerada |
 | **Instrução explícita e linguagem matemática precisa** | ●●● WWC 2021 recs. 1–2 | Vocabulário fixo, sempre com as mesmas palavras (§7). Exemplos resolvidos antes de praticar sozinha |
-| **Problemas por esquema.** Ensinar a reconhecer o tipo de problema: total, mudança, comparação | ●●● WWC 2021 rec. 5 | Recado do Tico: ela monta o modelo de barras do tipo de problema. **Nunca** dar dica de palavra-chave ("ganhou = somar"), porque essa regra falha nos problemas de comparação (Karp, Bush & Dougherty 2014) |
+| **Problemas por esquema.** Ensinar a reconhecer o tipo de problema: total, mudança, comparação | ●●● WWC 2021 rec. 5 | Recado do Bob: ela monta o modelo de barras do tipo de problema. **Nunca** dar dica de palavra-chave ("ganhou = somar"), porque essa regra falha nos problemas de comparação (Karp, Bush & Dougherty 2014) |
 | **Fluência com atividades cronometradas** | ●●○ WWC 2021 rec. 6; mas a pressão de tempo pesa mais em quem tem ansiedade (Caviola et al. 2017) | Relâmpago: **opcional**, só com fatos já dominados, competindo com o próprio recorde. Sem contagem regressiva |
 | **Prática de recuperação e espaçamento** | ●●● Dunlosky et al. 2013 (as duas técnicas de maior utilidade); Cepeda et al. 2006 | Aquecimento diário e revisões nos dias 1, 3, 7 e 14 |
 | **Prática intercalada** | ●●○ Taylor & Rohrer 2010 (4º ano); Dunlosky et al. 2013 (utilidade moderada) | **Em bloco** ao aprender uma habilidade nova; **intercalada** na revisão e nas salas seguintes |
@@ -29,10 +29,10 @@ citado como **WWC 2021**.
 | **Feedback imediato e explicativo** | ●●● Hattie & Timperley 2007; Van der Kleij, Feskens & Eggen 2015 (em ambientes digitais, feedback que explica supera o simples certo/errado). Kluger & DeNisi 1996: feedback sobre a **pessoa** pode piorar o desempenho | Resposta em até 1 s. O erro recebe um diagnóstico do erro comum. O feedback fala da tarefa, nunca da pessoa |
 | **Exemplo resolvido seguido de problema parecido** | ●●● Sweller (carga cognitiva); van Gog, Kester & Paas 2011. Efeito de reversão: o apoio que ajuda iniciantes atrapalha quem já domina (Kalyuga et al. 2003) | Modo Pensar (resolução guiada) seguido de **um problema novo com outros números**. Apoios retirados conforme a nota sobe |
 | **Integração intrínseca.** A matemática é a própria mecânica do jogo | ●●○ Habgood & Ainsworth 2011 | A conta **é** o cadeado |
-| **Analisar o erro de outra pessoa** | ●●○ Durkin & Rittle-Johnson 2012 (exemplos errados); Chase et al. 2009 (efeito protegido). Funciona melhor quando a criança já conhece um pouco do assunto | O Tico errou?: usado **apenas** em habilidades no estado "praticando", nunca na primeira apresentação |
-| **Escolha limitada** | ●●○ Patall, Cooper & Robinson 2008 (meta-análise); Ryan, Rigby & Przybylski 2006 | Ela escolhe entre 2 ou 3 portas, os nomes e as decorações |
+| **Analisar o erro de outra pessoa** | ●●○ Durkin & Rittle-Johnson 2012 (exemplos errados); Chase et al. 2009 (efeito protegido). Funciona melhor quando a criança já conhece um pouco do assunto | O Bob errou?: usado **apenas** em habilidades no estado "praticando", nunca na primeira apresentação |
+| **Escolha limitada** | ●●○ Patall, Cooper & Robinson 2008 (meta-análise); Ryan, Rigby & Przybylski 2006 | Ela escolhe entre 2 ou 3 portas, o nome e a aparência da Guardiã e as decorações do Ninho |
 | **Elogio específico ao processo, sem exagero** | ●●○ Mueller & Dweck 1998; Brummelman et al. 2014 (elogio exagerado faz mal a crianças com autoestima baixa). Intervenções de "mentalidade de crescimento" têm efeito pequeno e debatido (Sisk et al. 2018; Macnamara & Burgoyne 2023) | Falas que descrevem o que ela fez. Nada de "INCRÍVEL!!!". O elogio é um cuidado de linguagem, não a aposta principal |
-| **Princípios de multimídia** | ●●● Mayer, *Multimedia Learning* (3ª ed., 2021): coerência, sinalização, segmentação, modalidade e personalização | Narração com texto curto na tela, destaque do dado-chave, uma etapa por vez e o Tico falando de forma conversacional |
+| **Princípios de multimídia** | ●●● Mayer, *Multimedia Learning* (3ª ed., 2021): coerência, sinalização, segmentação, modalidade e personalização | Narração com texto curto na tela, destaque do dado-chave, uma etapa por vez e o Bob falando de forma conversacional |
 | **Voz sintética moderna** | ●●○ Craig & Schroeder 2017 e 2019: TTS moderno teve resultado equivalente ao de voz humana gravada | Confirma a decisão da voz Kokoro no MVP (ADR-009) |
 | **Detalhes sedutores atrapalham.** Enfeites interessantes, mas irrelevantes, reduzem a aprendizagem | ●●○ Rey 2012 (meta-análise) | **Nada decorativo se mexe na tela do enigma.** Reações engraçadas só na exploração. A música fica desligada durante os enigmas |
 | **Habilidade espacial é treinável** e ajuda na matemática | ●●● Uttal et al. 2013 (meta-análise) | Pelo menos 1 desafio espacial em cada mundo, e não só na Caverna das Formas |
@@ -80,11 +80,11 @@ noções básicas de número, vale levar esses dados à avaliação.
 | Som durante o enigma | Só voz e efeitos. Música apenas no mapa e no Ninho |
 | Retorno de ação | ≤ 1 s (visual e sonoro) |
 | Comemoração | ≤ 3 s, sempre pode pular |
-| Duração de enigma | 1–3 min. Se passar de 4 min, o Tico oferece ajuda |
+| Duração de enigma | 1–3 min. Se passar de 4 min, o Bob oferece ajuda |
 | Duração de sala | 8–12 min |
 | Pressão de tempo | **Nenhuma** por padrão |
 | Alvo de toque | ≥ 64 px. Arrastar com encaixe por ímã e tolerância generosa |
-| Layout | Posições fixas: 🔊 no canto superior esquerdo, inventário embaixo, Tico à direita |
+| Layout | Posições fixas: 🔊 no canto superior esquerdo, inventário embaixo, Bob à direita |
 | Saída | Pode sair a qualquer momento sem perder nada. Ao voltar, retoma com um resumo de 1 frase |
 | **Pausa ativa** | 2–3 min entre salas, opcional. Pausas ativas curtas melhoram o tempo em tarefa na sala de aula (Mahar et al. 2006; Watson et al. 2017). Sugestão: **andar numa reta numérica no chão** ("pule até o 7"), que treina número com o corpo (Link et al. 2013) |
 | Movimento | Ela pode jogar em pé, se mexer e balançar à vontade. Em crianças com TDAH, se movimentar durante tarefas de memória de trabalho se associou a melhor desempenho (Sarver et al. 2015) |
@@ -118,7 +118,7 @@ meninos é equivalente (Hyde et al. 2008). O que pesa são atitudes e contexto:
 **Portanto, o jogo:**
 1. Tem uma **protagonista cientista** e cards de mulheres na ciência. A competência é mostrada como algo que se constrói.
 2. Não expõe a criança: sem placar, sem tempo, sem comparação com outras pessoas.
-3. Trata o erro como **pista**. O Tico erra e acha graça.
+3. Trata o erro como **pista**. O Bob erra e acha graça.
 4. Percebe frustração (erros seguidos, toques aleatórios) e oferece **pausa ou um desafio mais fácil** antes que ela cresça.
 5. Dá prática espacial em todos os mundos.
 6. Usa o **Modo Família** para que os adultos conversem sobre matemática sem ansiedade, sem "fazer a conta por ela".
@@ -162,7 +162,7 @@ Baseada nos estudos sobre "gaming the system" (Baker, Corbett & Koedinger 2004) 
 
 **Cuidado com o TDAH:** o tempo de resposta varia muito em crianças com TDAH. Por isso, **só a combinação "rápida e
 errada"** conta como sinal. Acerto rápido nunca é suspeito, e lentidão não significa dificuldade.
-Quando há sinal, o Tico respira junto com ela (3 s) e o jogo entra no Modo Pensar. Ele nunca diz "você chutou".
+Quando há sinal, o Bob respira junto com ela (3 s) e o jogo entra no Modo Pensar. Ele nunca diz "você chutou".
 
 ### 4.4 Camada do domínio
 
@@ -211,7 +211,7 @@ As dicas **nunca terminam entregando a resposta**. Exemplo com 34 + 28:
 | Acerto | "Você juntou as dezenas primeiro. Funcionou!" | "Parabéns, gênio!" / "INCRÍVEL, PERFEITO!!!" |
 | Erro com erro comum identificado | "Quase! O 3 está no lugar das dezenas ou das unidades?" | "Errado." / "Tente de novo." |
 | Erro sem diagnóstico | "O cadeado não girou. Vamos olhar juntas?" | Buzina, ✖ vermelho |
-| Fim de sala | O Tico cita **uma coisa concreta** que ela fez ("Você conferiu na reta!") | Elogio genérico |
+| Fim de sala | O Bob cita **uma coisa concreta** que ela fez ("Você conferiu na reta!") | Elogio genérico |
 | Modo Pensar | "Vamos fazer juntas, um passo de cada vez." | "Você está chutando." |
 
 **Vocabulário fixo** (sempre as mesmas palavras, WWC 2021 rec. 2): unidade, dezena, centena, juntar, tirar, parcela,
@@ -307,11 +307,11 @@ Correções:
    mentalidade (Sisk 2018; Macnamara & Burgoyne 2023).
 7. **Bônus de sementes e Selo da Persistência por errar:** eles incentivavam erros de propósito e contrariavam o
    anti-chute. Foram removidos e substituídos pela regra de que nenhuma recompensa depende de errar.
-8. O Tico errou?: limitado a habilidades em prática, porque exemplos errados funcionam melhor com algum conhecimento prévio.
+8. O Bob errou?: limitado a habilidades em prática, porque exemplos errados funcionam melhor com algum conhecimento prévio.
 9. Detecção de chute ajustada à variabilidade do tempo de resposta no TDAH: só "rápido e errado" conta.
 10. Alvo de acerto passou de 80% para 80–85%, começando em 85% (Jansen 2013).
 
 Acréscimos: guia WWC 2021 (instrução explícita, vocabulário fixo, esquemas de problema, reta numérica, fluência
 opcional), manipuláveis sem enfeite, princípios de Mayer, detalhes sedutores, memória de trabalho, habilidade espacial,
 intercalação de itens fáceis, tempo de tela (SBP 2024), aviso de que o jogo não é tratamento, mecânicas novas
-**Estimar na Reta** e **Crie um enigma para o Tico** (a BNCC pede "resolver **e elaborar** problemas").
+**Estimar na Reta** e **Crie um enigma para o Bob** (a BNCC pede "resolver **e elaborar** problemas").

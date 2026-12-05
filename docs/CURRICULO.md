@@ -12,9 +12,9 @@ O grafo de pré-requisitos fica em `content/skills.json` (formato em ARQUITETURA
 | EF02MA03 | Comparar quantidades (correspondência): quantos a mais/a menos | 1, 2 | `match-pairs` |
 | EF02MA04 | Compor e decompor números de até 3 ordens (material manipulável) | 1 | `place-value-lock` |
 | EF02MA05 | Fatos básicos de adição e subtração; cálculo mental | 2 | `volcano-balance`, `number-line-jumps`, `flash-facts`* |
-| EF02MA06 | Problemas de adição e subtração (juntar, acrescentar, separar, retirar) até 3 ordens | 2 | `story-problem`, `volcano-balance`, `pose-for-tico` |
-| EF02MA07 | Multiplicação por 2, 3, 4 e 5 como soma de parcelas iguais (resolver e elaborar) | 4 | `egg-groups`, `pose-for-tico` |
-| EF02MA08 | Dobro, metade, triplo e terça parte (resolver e elaborar) | 4 | `fair-share`, `pose-for-tico` |
+| EF02MA06 | Problemas de adição e subtração (juntar, acrescentar, separar, retirar) até 3 ordens | 2 | `story-problem`, `volcano-balance`, `pose-for-bob` |
+| EF02MA07 | Multiplicação por 2, 3, 4 e 5 como soma de parcelas iguais (resolver e elaborar) | 4 | `egg-groups`, `pose-for-bob` |
+| EF02MA08 | Dobro, metade, triplo e terça parte (resolver e elaborar) | 4 | `fair-share`, `pose-for-bob` |
 | EF02MA09 | Sequências crescentes e decrescentes com regularidade | 3 | `stepping-stones` |
 | EF02MA10 | Descrever padrão de sequências repetitivas e recursivas | 3 | `pattern-necklace` |
 | EF02MA11 | Elementos ausentes em sequências | 3 | `stepping-stones`, `pattern-necklace` |
@@ -30,7 +30,7 @@ O grafo de pré-requisitos fica em `content/skills.json` (formato em ARQUITETURA
 | EF02MA21 | Classificar eventos: impossível, pouco provável, muito provável | 8 | `chance-jar` |
 | EF02MA22 | Ler tabelas de dupla entrada e gráficos de colunas/barras | 8 | `bar-chart`, `two-way-table` |
 | EF02MA23 | Pesquisa com até 30 elementos: organizar em lista, tabela, gráfico | 8 | `bar-chart` (modo construir) |
-| (todas) | Análise do erro e explicação | todos | `tico-mistake` |
+| (todas) | Análise do erro e explicação | todos | `bob-mistake` |
 
 \* `flash-facts` (desafio relâmpago) só pode ser usado em habilidade **já dominada** e só quando os responsáveis ativarem a opção.
 
@@ -58,7 +58,7 @@ esquema, e não palavras-chave.
 | **Comparação** (maior − menor = diferença) | quantos a mais, quantos a menos | duas barras, uma sobre a outra, com a diferença destacada |
 
 Progressão: total e mudança com o resultado desconhecido → comparação → parte, início ou mudança desconhecidos →
-dois passos. Em cada esquema ela também **elabora** problemas (`pose-for-tico`).
+dois passos. Em cada esquema ela também **elabora** problemas (`pose-for-bob`).
 
 ### Multiplicação (EF02MA07/08)
 **N1** Grupos de 2 com até 5 grupos, montando visualmente · **N2** ×2 e ×5 · **N3** ×3 e ×4 ·

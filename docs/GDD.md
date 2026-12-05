@@ -25,16 +25,18 @@ Numa noite de tempestade, um raio atinge o **Relógio do Tempo** do Museu dos Di
 ovos de várias eras aparecem trancados em salas misteriosas. Os cadeados foram criados há muito tempo por um guardião
 inventor que adorava enigmas.
 
-A jogadora é a **nova Guardiã** (avatar personalizável, com o nome que ela escolher). O parceiro dela é o **Tico**, o
+A jogadora é a **nova Guardiã** (avatar personalizável, com o nome que ela escolher). O parceiro dela é o **Bob**, o
 primeiro filhote que chocou. Ele é animado, carinhoso e **meio atrapalhado com números**: às vezes erra e pede ajuda.
-Ensinar o Tico faz parte do jogo (efeito protegido, ver PEDAGOGIA §2).
+Ensinar o Bob faz parte do jogo (efeito protegido, ver PEDAGOGIA §1).
 
 - Cada **sala** aberta resgata um ovo, que choca no **Ninho**.
 - Cada **mundo** concluído devolve uma **engrenagem** ao Relógio.
 - Com as 8 engrenagens, o Relógio volta a funcionar e há uma festa final no museu, com todos os filhotes que ela salvou.
 
-> A própria jogadora escolhe o nome do Tico e da Guardiã no primeiro uso. Ter esse controle aumenta o vínculo com o jogo
-> (Teoria da Autodeterminação).
+> O companheiro se chama **Bob**, e o nome é fixo para que a narração possa falar o nome dele. No primeiro uso, a
+> jogadora escolhe o nome e a aparência da Guardiã. O nome dela aparece escrito na tela, mas a voz a chama de
+> "Guardiã", porque falas geradas antes não conseguem dizer um nome escolhido na hora. Ter essas escolhas aumenta o
+> vínculo com o jogo (Teoria da Autodeterminação).
 
 ## 3. Mundos (alas do museu)
 
@@ -103,7 +105,7 @@ conclusão, como num escape room de verdade.
 | Cadeado abrindo + chave | Cada enigma | Retorno imediato (importante para TDAH) |
 | Ovo choca → filhote no Ninho | Cada sala | Vínculo, cuidado, sensação de concluir |
 | Sementes 🌱 | Por enigma concluído, sempre a mesma quantidade (com ou sem dica) | Não premiar velocidade. **Nenhuma recompensa depende de errar** (PEDAGOGIA §1) |
-| Comentário do Tico | Fim de cada sala | Elogio específico a **uma coisa concreta** que ela fez. É feedback de processo, sem item |
+| Comentário do Bob | Fim de cada sala | Elogio específico a **uma coisa concreta** que ela fez. É feedback de processo, sem item |
 | Card de fóssil | Cada filhote | Curiosidade, leitura |
 | Engrenagem | Cada mundo | Meta de longo prazo e história |
 

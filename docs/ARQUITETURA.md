@@ -43,7 +43,7 @@ src/
     <id>/              # uma pasta por mecânica (ver §4)
     registry.ts        # registro: id → definição (gerado pelo script new:mechanic)
   manipulatives/       # blocks, lockWheels, numpad, numberLine, tenFrame, coins, clock, calendar, grid, ruler, chart, dragSlots
-  ui/                  # design system: Button, SpeechBubble, Panel, Inventory, LockProgress, Tico, tokens.css
+  ui/                  # design system: Button, SpeechBubble, Panel, Inventory, LockProgress, Bob, tokens.css
 content/
   skills.json          # grafo BNCC (habilidades + pré-requisitos)
   misconceptions.json  # biblioteca de erros comuns (feedback + dica)
@@ -193,7 +193,7 @@ desenvolvimento. O jogo só toca arquivos prontos, por isso soa igual no Android
   também treina o nome dos números.
 - Quando o número precisa estar na frase, use um modelo com espaço: `"O ovo choca em {n} dias"` toca
   `prefixo → num.9 → sufixo`, um atrás do outro.
-- **Tico:** a mesma voz, mais aguda e um pouco mais rápida (`speed` do Kokoro + ajuste de tom no ffmpeg). Assim
+- **Bob:** a mesma voz, mais aguda e um pouco mais rápida (`speed` do Kokoro + ajuste de tom no ffmpeg). Assim
   personagem e narradora soam diferentes sem precisar de uma segunda voz.
 
 **Ordem de busca do `voiceLine(id)`:** pacote da família (`vo-family/<id>.ogg`) → pacote gerado (`vo/<id>.ogg`) →
@@ -233,7 +233,7 @@ Canais separados (voz, efeitos, música), cada um com seu volume. A música abai
   no toque.
 - **Teclado no notebook:** os algarismos digitam no `numpad` e no `lockWheels`, ↑↓ giram a roda selecionada, Enter
   confirma, Espaço repete a fala e Esc pausa. O foco fica sempre visível.
-- **Android na vertical:** aparece uma tela pedindo para girar o aparelho (com o Tico deitado de lado).
+- **Android na vertical:** aparece uma tela pedindo para girar o aparelho (com o Bob deitado de lado).
 - **Cada aparelho tem o seu save** (ADR-006). Para levar o progresso de um para o outro: Área dos Responsáveis →
   Exportar → Importar no outro aparelho. Se ela alternar muito entre os dois, vale avaliar uma sincronização simples
   (num ADR futuro).

@@ -27,7 +27,7 @@ cenário, não nas peças. Dinheiro realista só aparece para **reconhecer** moe
 | ⭐ `stepping-stones`* | **Ponte de Pedras** | Ver Mundo 3. Usada no M1 com passo +10/+1 para conectar com valor posicional | `numberLine`, `numpad` | ≤ 1/100 |
 | `volcano-balance` | **Balança do Vulcão** | Equilibrar a balança: de um lado o ovo pesando *a* e a pedra *?*; do outro *b*. Ela arrasta pesos de 1, 5, 10 e 100. Aceita qualquer combinação cuja soma esteja certa | `balance` | ≤ 1/50 |
 | `number-line-jumps` | **Saltos do Dino** | Levar o dino de *a* até *b* planejando saltos (+10, +1, −1). A resposta é o **total pulado**, e o caminho fica visível (a estratégia aparece) | `numberLine` | ≤ 1/50 |
-| `story-problem` | **Recado do Tico** | O Tico narra um problema curto. **Chave dupla:** ① montar o modelo de barras (qual parte falta) ② calcular | `chart` (barras), `numpad`, `blocks` | ≤ 1/200 |
+| `story-problem` | **Recado do Bob** | O Bob narra um problema curto. **Chave dupla:** ① montar o modelo de barras (qual parte falta) ② calcular | `chart` (barras), `numpad`, `blocks` | ≤ 1/200 |
 | `flash-facts` | **Relâmpago** (opcional) | 5 fatos dominados, com um tempo visual suave **e opcional**. Só para fluência | `numpad` | ≤ 1/20 por fato |
 
 ## Mundo 3 — Floresta dos Padrões
@@ -79,8 +79,8 @@ cenário, não nas peças. Dinheiro realista só aparece para **reconhecer** moe
 
 | id | Nome | Como joga | Chute |
 |---|---|---|---|
-| `tico-mistake` | **O Tico errou?** | O Tico mostra uma resolução **com um erro comum** (da biblioteca de erros). Ela ① toca no passo errado ② corrige o valor. Funciona para qualquer habilidade que tenha erros comuns cadastrados. **Só aparece para habilidades no estado "praticando"**, nunca na primeira apresentação | ≤ 1/(passos × 100) |
-| `pose-for-tico` | **Crie um enigma para o Tico** | Cobre o "elaborar problemas" da BNCC (EF02MA06/07/08). Ela escolhe um cartão de situação (juntar, tirar, comparar, grupos iguais), monta os números com blocos e diz a resposta. O Tico resolve, às vezes errando, e ela confere | ≤ 1/100 (a resposta dela é conferida pelo cálculo) |
+| `bob-mistake` | **O Bob errou?** | O Bob mostra uma resolução **com um erro comum** (da biblioteca de erros). Ela ① toca no passo errado ② corrige o valor. Funciona para qualquer habilidade que tenha erros comuns cadastrados. **Só aparece para habilidades no estado "praticando"**, nunca na primeira apresentação | ≤ 1/(passos × 100) |
+| `pose-for-bob` | **Crie um enigma para o Bob** | Cobre o "elaborar problemas" da BNCC (EF02MA06/07/08). Ela escolhe um cartão de situação (juntar, tirar, comparar, grupos iguais), monta os números com blocos e diz a resposta. O Bob resolve, às vezes errando, e ela confere | ≤ 1/100 (a resposta dela é conferida pelo cálculo) |
 | `exit-door` | **Porta Final** | Meta-enigma que **reaproveita uma mecânica** com parâmetros vindos das chaves da sala (por exemplo, `bone-order` com os 4 números obtidos). Não é uma mecânica nova | herdado |
 
 ## Modelo de ficha (para propor uma mecânica nova)

@@ -26,7 +26,7 @@ Hospedar as fontes localmente (para funcionar offline). Texto de instrução com
 | **Manipuláveis** (blocos, reta, relógio, régua, gráficos, grade) | **Desenhados em código (SVG)** | Precisão matemática, tamanho dinâmico e custo zero de assets |
 | UI (botões, painéis, ícones) | **Kenney.nl** (UI Pack, Game Icons, Board Game Icons; CC0) + SVG próprio | Manter um único estilo |
 | Cenários das salas | Ilustração própria (vetor plano) **ou** gerada por IA de imagem com um **guia de estilo fixo** (abaixo), revisada por um humano | 1 cenário por sala, em WebP com 1920 px de largura |
-| Tico, Guardiã e filhotes | Mesmo processo, com **folha de personagem** (frente, lado e 4–6 expressões) | Expressões: feliz, pensando, surpreso, comemorando, sonolento, "ops" |
+| Bob, Guardiã e filhotes | Mesmo processo, com **folha de personagem** (frente, lado e 4–6 expressões) | Expressões: feliz, pensando, surpreso, comemorando, sonolento, "ops" |
 | Emojis e ícones extras | **OpenMoji** (CC BY-SA 4.0) | Exige atribuição e compartilhamento pela mesma licença |
 | Dinheiro (Real) | **Ilustração estilizada** com valor, cor dominante e animal da cédula, sem reproduzir a cédula de verdade | Evita problema legal e mantém a semelhança para aprender |
 
@@ -75,7 +75,7 @@ Uso no script: `KPipeline(lang_code="p")` (português do Brasil) com `voice="pf_
 
 **Controle de qualidade da pronúncia:** o português é uma língua menos treinada no Kokoro do que o inglês. Ouça as falas
 de cada sala antes do playtest. Quando uma palavra sair errada, registre uma grafia fonética em
-`content/lines/pronuncia.json` (por exemplo `"Tico": "Tíco"`). O `manifest.ts` aplica essas grafias só no texto que vai
+`content/lines/pronuncia.json` (por exemplo `"Bob": "Bóbi"`). O `manifest.ts` aplica essas grafias só no texto que vai
 para a voz; o texto exibido na tela não muda.
 
 **Depois do MVP: voz da família.** Grave as falas principais com o celular num cômodo silencioso, guiando-se pelo
