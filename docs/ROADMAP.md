@@ -12,6 +12,7 @@ Pronto do [AGENTS.md](../AGENTS.md).
 - 2026-12-04 — **M0-1 concluído** (branch `m0-1-fundacao`): Vite 8 + React 19 + TS 7 strict + Biome + Vitest + Playwright (tablet, notebook, Firefox no CI) + workflow de CI. Tudo verde localmente; o CI só roda depois que o repositório estiver no GitHub. Próximo: M0-2.
 - 2026-12-04 — Companheiro renomeado para **Bob** (nome fixo, para a narração poder falá-lo).
 - 2026-12-04 — **M0-2 concluído** (branch `m0-2-rng-tipos`): `src/engine/rng.ts` (mulberry32, idêntico à referência em 70 mil valores) + contrato `src/mechanics/types.ts` (a ordem da escada de dicas e os códigos BNCC são checados pelo tipo) + mecânica de exemplo testada com 500 sementes. 17 testes verdes. Próximo: M0-3.
+- 2026-12-05 — **M0-3 concluído** (branch `m0-3-schemas-conteudo`): schemas Zod em `src/content/` + `npm run validate:content` (no `check` e no CI), com exemplo inválido testado; `content/` inicial (23 habilidades BNCC, sem pré-requisitos ainda) e `CREDITOS.md`. O catálogo de mecânicas do validador está vazio até o M0-4 ligar o registro (atenção: o Node não carrega `.tsx`). Próximo: M0-4.
 
 ## M0 — Fundação técnica
 

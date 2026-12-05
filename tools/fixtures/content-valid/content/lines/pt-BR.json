@@ -1,0 +1,11 @@
+{
+  "test-world.title": "Ala de Teste",
+  "test-01.title": "Sala de Teste",
+  "test-01.intro": "Abra os três cadeados.",
+  "test-01.rescue": { "text": "Você me achou!", "speaker": "bob" },
+  "dino.staurikosaurus.name": "Estauricossauro",
+  "dino.staurikosaurus.fact": "Ele viveu no Rio Grande do Sul.",
+  "misc.pv-concat.feedback": "Olhe as placas, as barras e os cubos.",
+  "misc.pv-concat.hint": "Monte o número com os blocos.",
+  "hatch.days": "O ovo choca em {n} dias."
+}

@@ -1,0 +1,117 @@
+[
+  {
+    "id": "EF02MA01",
+    "bncc": "EF02MA01",
+    "label": "Comparar e ordenar naturais até centenas (valor posicional, função do zero)"
+  },
+  {
+    "id": "EF02MA02",
+    "bncc": "EF02MA02",
+    "label": "Estimar e contar coleções até 1000"
+  },
+  {
+    "id": "EF02MA03",
+    "bncc": "EF02MA03",
+    "label": "Comparar quantidades: quantos a mais, quantos a menos"
+  },
+  {
+    "id": "EF02MA04",
+    "bncc": "EF02MA04",
+    "label": "Compor e decompor números de até 3 ordens"
+  },
+  {
+    "id": "EF02MA05",
+    "bncc": "EF02MA05",
+    "label": "Fatos básicos de adição e subtração; cálculo mental"
+  },
+  {
+    "id": "EF02MA06",
+    "bncc": "EF02MA06",
+    "label": "Problemas de adição e subtração até 3 ordens"
+  },
+  {
+    "id": "EF02MA07",
+    "bncc": "EF02MA07",
+    "label": "Multiplicação por 2, 3, 4 e 5 como soma de parcelas iguais"
+  },
+  {
+    "id": "EF02MA08",
+    "bncc": "EF02MA08",
+    "label": "Dobro, metade, triplo e terça parte"
+  },
+  {
+    "id": "EF02MA09",
+    "bncc": "EF02MA09",
+    "label": "Sequências crescentes e decrescentes com regularidade"
+  },
+  {
+    "id": "EF02MA10",
+    "bncc": "EF02MA10",
+    "label": "Descrever o padrão de sequências repetitivas e recursivas"
+  },
+  {
+    "id": "EF02MA11",
+    "bncc": "EF02MA11",
+    "label": "Elementos ausentes em sequências"
+  },
+  {
+    "id": "EF02MA12",
+    "bncc": "EF02MA12",
+    "label": "Localização e deslocamento com pontos de referência"
+  },
+  {
+    "id": "EF02MA13",
+    "bncc": "EF02MA13",
+    "label": "Esboçar roteiros e plantas simples"
+  },
+  {
+    "id": "EF02MA14",
+    "bncc": "EF02MA14",
+    "label": "Figuras espaciais: cubo, bloco, pirâmide, cone, cilindro, esfera"
+  },
+  {
+    "id": "EF02MA15",
+    "bncc": "EF02MA15",
+    "label": "Figuras planas em várias posições"
+  },
+  {
+    "id": "EF02MA16",
+    "bncc": "EF02MA16",
+    "label": "Medir comprimento (unidades não padronizadas, m, cm, mm)"
+  },
+  {
+    "id": "EF02MA17",
+    "bncc": "EF02MA17",
+    "label": "Capacidade e massa (L, mL, g, kg)"
+  },
+  {
+    "id": "EF02MA18",
+    "bncc": "EF02MA18",
+    "label": "Intervalos entre datas no calendário"
+  },
+  {
+    "id": "EF02MA19",
+    "bncc": "EF02MA19",
+    "label": "Duração com relógio digital (início e fim)"
+  },
+  {
+    "id": "EF02MA20",
+    "bncc": "EF02MA20",
+    "label": "Equivalência de moedas e cédulas do Real"
+  },
+  {
+    "id": "EF02MA21",
+    "bncc": "EF02MA21",
+    "label": "Classificar eventos: impossível, pouco provável, muito provável"
+  },
+  {
+    "id": "EF02MA22",
+    "bncc": "EF02MA22",
+    "label": "Ler tabelas de dupla entrada e gráficos de colunas ou barras"
+  },
+  {
+    "id": "EF02MA23",
+    "bncc": "EF02MA23",
+    "label": "Pesquisa com até 30 elementos: lista, tabela e gráfico"
+  }
+]

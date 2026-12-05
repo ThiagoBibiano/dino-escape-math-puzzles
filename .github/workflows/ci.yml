@@ -14,7 +14,7 @@ concurrency:
 
 jobs:
   check:
-    name: typecheck · lint · test · build
+    name: typecheck · lint · test · conteúdo · build
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
@@ -26,6 +26,7 @@ jobs:
       - run: npm run typecheck
       - run: npm run lint:ci
       - run: npm test
+      - run: npm run validate:content
       - run: npm run build
 
   e2e:

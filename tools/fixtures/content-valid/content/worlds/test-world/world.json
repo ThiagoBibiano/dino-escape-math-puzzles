@@ -1,0 +1,7 @@
+{
+  "id": "test-world",
+  "order": 1,
+  "title": "line:test-world.title",
+  "gear": "bronze",
+  "rooms": ["test-01"]
+}

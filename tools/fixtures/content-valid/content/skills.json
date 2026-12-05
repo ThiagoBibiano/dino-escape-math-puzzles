@@ -1,0 +1,10 @@
+[
+  { "id": "EF02MA01", "bncc": "EF02MA01", "label": "Comparar e ordenar números" },
+  { "id": "EF02MA04", "bncc": "EF02MA04", "label": "Compor e decompor números" },
+  {
+    "id": "EF02MA04.decompose-2d",
+    "bncc": "EF02MA04",
+    "label": "Decompor até 99",
+    "requires": ["EF02MA01"]
+  }
+]

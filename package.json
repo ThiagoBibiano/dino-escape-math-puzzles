@@ -18,7 +18,8 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "e2e": "playwright test",
-    "check": "npm run typecheck && npm run lint && npm test"
+    "validate:content": "node tools/validate-content.ts",
+    "check": "npm run typecheck && npm run lint && npm test && npm run validate:content"
   },
   "dependencies": {
     "react": "19.3.1",

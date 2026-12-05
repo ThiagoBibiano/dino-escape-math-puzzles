@@ -45,6 +45,7 @@ src/
     registry.ts        # registro: id → definição (gerado pelo script new:mechanic)
   manipulatives/       # blocks, lockWheels, numpad, numberLine, tenFrame, coins, clock, calendar, grid, ruler, chart, dragSlots
   ui/                  # design system: Button, SpeechBubble, Panel, Inventory, LockProgress, Bob, tokens.css
+  content/             # schemas Zod do conteúdo (fonte dos tipos) + validação cruzada; roda também no Node
 content/
   skills.json          # grafo BNCC (habilidades + pré-requisitos)
   misconceptions.json  # biblioteca de erros comuns (feedback + dica)
@@ -160,8 +161,14 @@ Assim as regras pedagógicas ficam num só lugar e mudam de uma vez para todo o 
 ```
 
 - `levelRange` limita o que o motor adaptativo pode escolher naquela sala. O nível exato é decidido em tempo real.
-- `tools/validate-content.ts` verifica: schema Zod; ids únicos; `mechanic` registrada; `params` válidos para a mecânica;
-  `line:*` existe em `lines/pt-BR.json`; asset existe e tem entrada em `CREDITOS.md`; habilidade existe no grafo.
+- Os formatos exatos estão em [src/content/schemas.ts](../src/content/schemas.ts). Uma fala em `lines/pt-BR.json` é
+  `"chave": "texto"` (narradora) ou `"chave": { "text": "...", "speaker": "bob" }`; o conteúdo a chama de `line:chave`.
+- `tools/validate-content.ts` verifica: schema Zod (chave desconhecida também é erro); ids únicos; pasta e nome de
+  arquivo iguais aos ids; `mechanic` registrada; `params` válidos em cada nível do `levelRange`; chaves da porta dadas
+  por enigmas da sala; `line:*` existe em `lines/pt-BR.json`; habilidade existe no grafo, sem ciclos; dino existe;
+  asset existe e tem crédito com licença aceita; até 4 alvos por sala (os 3 fixos completam os 7) a ≥ 64 px um do
+  outro; falas sem as palavras barradas pelas regras 4 e 5 e pela PEDAGOGIA §7 ([wording.ts](../src/content/wording.ts)).
+  Os erros de schema aparecem primeiro; as referências cruzadas são conferidas quando todos os arquivos carregam.
 
 ## 6. Motor adaptativo (implementação)
 

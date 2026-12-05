@@ -1,0 +1,26 @@
+{
+  "id": "test-01",
+  "world": "test-world",
+  "title": "Sala de Teste",
+  "background": "img/test/room.svg",
+  "focusSkills": ["EF02MA1"],
+  "intro": "line:test-01.intro",
+  "puzzles": [
+    {
+      "id": "safe",
+      "mechanic": "sum-dummy",
+      "hotspot": { "x": 1.4, "y": 0.58 },
+      "levelRange": [3, 1],
+      "reward": "key-green"
+    },
+    {
+      "id": "shelf",
+      "mechanic": "sum-dummy",
+      "hotspot": { "x": 0.7, "y": 0.4 },
+      "levelrange": [1, 2],
+      "reward": "key-blue"
+    }
+  ],
+  "exitDoor": { "mechanic": "sum-dummy", "requires": [] },
+  "rescue": { "dino": "staurikosaurus", "line": "line:test-01.rescue" }
+}

@@ -1,0 +1,8 @@
+[
+  {
+    "id": "pv-concat",
+    "skills": ["EF02MA04"],
+    "feedback": "line:misc.pv-concat.feedback",
+    "hint": "line:misc.pv-concat.hint"
+  }
+]
