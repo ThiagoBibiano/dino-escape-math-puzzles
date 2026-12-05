@@ -10,6 +10,7 @@ export {
   issuesFromZod,
   setPortugueseMessages,
 } from './issues.ts';
+export { lineKey, resolveLine } from './lines.ts';
 export {
   MAX_ROOM_HOTSPOTS,
   type MechanicCatalog,

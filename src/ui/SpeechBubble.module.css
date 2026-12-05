@@ -1,0 +1,34 @@
+.bubble {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  max-width: 640px;
+  padding: var(--space-3);
+  border: var(--outline);
+  border-radius: var(--radius);
+  background: var(--color-paper);
+  box-shadow: var(--shadow-block);
+}
+
+/*
+ * Só o Bob tem ponta no balão, apontando para a direita da tela, onde ele fica. A narradora não aparece.
+ * A ponta é um quadrado girado com o contorno só nos dois lados de fora.
+ */
+.bubble[data-speaker="bob"]::after {
+  content: "";
+  position: absolute;
+  bottom: -14px;
+  right: 48px;
+  width: 24px;
+  height: 24px;
+  border-right: var(--outline);
+  border-bottom: var(--outline);
+  background: var(--color-paper);
+  transform: rotate(45deg);
+}
+
+.text {
+  margin: 0;
+  font-size: var(--text-instruction);
+}

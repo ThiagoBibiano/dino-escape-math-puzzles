@@ -1,0 +1,16 @@
+/* Andika (SIL, OFL-1.1), hospedada no próprio jogo para funcionar offline. Créditos em public/assets/CREDITOS.md. */
+@font-face {
+  font-family: "Andika";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/andika/andika-latin-400-normal.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Andika";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/andika/andika-latin-700-normal.woff2") format("woff2");
+}

@@ -1,0 +1,32 @@
+.home {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 144px;
+}
+
+.title {
+  margin: 0;
+  font-size: var(--text-title);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.subtitle {
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-subtitle);
+  color: var(--color-ink-soft);
+}
+
+.start {
+  margin-top: 72px;
+}
+
+/* O Bob fica à direita (PEDAGOGIA §2, layout fixo); o balão fica logo acima de onde ele vai estar. */
+.bob {
+  position: absolute;
+  right: 64px;
+  bottom: 120px;
+}

@@ -1,0 +1,39 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  overflow: hidden;
+  /* Moldura decorada que aparece quando a tela não tem a proporção 16:10 do palco. */
+  background-color: var(--color-sand-deep);
+  background-image: radial-gradient(rgb(58 42 31 / 0.12) 3px, transparent 3px);
+  background-size: 32px 32px;
+  color: var(--color-ink);
+  font-family: var(--font-text);
+  line-height: var(--line-height);
+  /* Toque: sem zoom de toque duplo, sem seleção de texto e sem o realce azul do Android. */
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  overscroll-behavior: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+/* O foco do teclado fica sempre visível (ARQUITETURA §10). */
+:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: 4px;
+}

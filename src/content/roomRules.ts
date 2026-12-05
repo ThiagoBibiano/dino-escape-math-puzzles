@@ -4,6 +4,7 @@
  */
 import type { z } from 'zod';
 import { LEVELS, type Level } from '../mechanics/types.ts';
+import { MIN_TARGET_PX, STAGE_HEIGHT, STAGE_WIDTH } from '../ui/layout.ts';
 import { formatPath, type Report } from './issues.ts';
 import type { Room } from './schemas.ts';
 
@@ -15,11 +16,6 @@ export interface MechanicParamsSpec {
 
 /** Mecânicas registradas: id → params e níveis. */
 export type MechanicCatalog = ReadonlyMap<string, MechanicParamsSpec>;
-
-/** Palco lógico (ARQUITETURA §10) e alvo mínimo de toque (AGENTS, regra 6). */
-const STAGE_WIDTH = 1280;
-const STAGE_HEIGHT = 800;
-const MIN_TARGET_PX = 64;
 
 /**
  * No máximo 7 elementos interativos por tela (PEDAGOGIA §2). A RoomScene já tem 3 fixos (🔊, pausa e

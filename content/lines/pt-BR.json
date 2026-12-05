@@ -1,1 +1,8 @@
-{}
+{
+  "app.title": "Dino Fuga",
+  "app.subtitle": "A Guardiã dos Filhotes",
+  "home.start": "Começar",
+  "home.bob-hello": { "text": "Oi! Eu sou o Bob. Vamos salvar os filhotes?", "speaker": "bob" },
+  "ui.repeat": "Ouvir de novo",
+  "ui.rotate": "Vire o aparelho de lado para jogar."
+}

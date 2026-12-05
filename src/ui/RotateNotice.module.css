@@ -1,0 +1,28 @@
+.notice {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  background: var(--color-sand);
+}
+
+/* Um foco de animação só: o tablet balança devagar. Com movimento reduzido, fica parado. */
+.icon {
+  color: var(--color-petrol);
+  animation: tilt var(--motion-slow) ease-in-out infinite;
+}
+
+@keyframes tilt {
+  0%,
+  30% {
+    transform: rotate(0deg);
+  }
+  60%,
+  100% {
+    transform: rotate(-90deg);
+  }
+}

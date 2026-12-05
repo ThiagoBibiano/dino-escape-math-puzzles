@@ -6,3 +6,4 @@ terminada em `/**` cobre a pasta inteira (por exemplo `audio/vo/**`).
 
 | arquivo | autor/fonte | licença | url | alterações |
 |---|---|---|---|---|
+| `fonts/andika/**` | SIL International, via `@fontsource/andika` 5.3.0 | OFL-1.1 | https://software.sil.org/andika/ | só o subconjunto latin (woff2) do Fontsource; licença em `OFL.txt` |

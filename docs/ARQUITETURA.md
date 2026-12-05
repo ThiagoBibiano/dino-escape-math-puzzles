@@ -46,7 +46,8 @@ src/
     <id>/              # uma pasta por mecânica (ver §4)
     registry.ts        # registro: id → definição; encontra as pastas sozinho (import.meta.glob, ADR-012)
   manipulatives/       # blocks, lockWheels, numpad, numberLine, tenFrame, coins, clock, calendar, grid, ruler, chart, dragSlots
-  ui/                  # design system: Button, SpeechBubble, Panel, Inventory, LockProgress, Bob, tokens.css
+  ui/                  # design system: tokens.css, Stage (palco + escala), Button, SpeechBubble, RotateNotice,
+                       # LineText/getLine (todo texto vem das falas), NarratorContext; depois Panel, Inventory, Bob
   content/             # schemas Zod do conteúdo (fonte dos tipos) + validação cruzada; roda também no Node
 content/
   skills.json          # grafo BNCC (habilidades + pré-requisitos)
