@@ -73,7 +73,7 @@ cenário, não nas peças. Dinheiro realista só aparece para **reconhecer** moe
 |---|---|---|---|---|
 | `bar-chart` | **Mapa das Estrelas** | Ler: "quantas estrelas a mais no grupo azul?" (resposta construída). Construir: transformar uma contagem com tracinhos em colunas, arrastando a altura | `chart`, `numpad` | ≤ 1/20⁴ (construir) |
 | `two-way-table` | **Tabela do Telescópio** | Achar o código do cadeado cruzando linha × coluna em 2–3 perguntas | `numpad` | ≤ 1/100 |
-| `egg-chance` | **Saco de Ovos** | Saco com 9 ovos verdes e 1 azul, e outros cenários. Classificar 5 eventos em impossível / pouco provável / muito provável | `dragSlots` | 3⁻⁵ |
+| `chance-jar` | **Pote de Estrelas** | Pote com 9 estrelas amarelas e 1 azul, e outros cenários. Classificar 5 eventos em impossível / pouco provável / muito provável | `dragSlots` | 3⁻⁵ |
 
 ## Transversal
 

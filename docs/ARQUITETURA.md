@@ -23,7 +23,8 @@ um teste que o protege. Isso permite que várias IAs trabalhem em paralelo sem q
 | Plataformas | Chrome no Android + notebook (Chrome, Edge ou Firefox) | Ver §10 |
 | Voz (build) | **Kokoro-82M**, voz `pf_dora` (feminina pt-BR, Apache-2.0), gerada offline por script Python | O jogo só toca arquivos, então soa igual em todo aparelho (§8, ADR-009) |
 
-Versões estáveis fixadas no `package.json` durante o M0. O **Phaser** fica para o futuro, caso alguma sala precise de
+Versões exatas fixadas no `package.json` no M0-1: React 19.3, Vite 8.4, **TypeScript 7.0** (compilador nativo),
+Vitest 5.1, Playwright 1.65, Biome 2.6, sobre **Node 26 LTS** (`.nvmrc`). O **Phaser** fica para o futuro, caso alguma sala precise de
 um minijogo de ação: ele entraria como um `<canvas>` dentro de uma mecânica, sem mudar o resto (ver DECISOES).
 
 ## 2. Estrutura de pastas

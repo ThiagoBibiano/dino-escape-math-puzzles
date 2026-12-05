@@ -17,7 +17,7 @@ citado como **WWC 2021**.
 | Princípio | Evidência | Como aparece no jogo |
 |---|---|---|
 | **Concreto → pictórico → abstrato.** Começar com objetos e retirar o apoio aos poucos | ●●● Fyfe et al. 2014; Carbonneau, Marley & Selig 2013 (meta-análise: manipuláveis ajudam, sobretudo com orientação explícita); WWC 2021 rec. 3 | Todo enigma tem um manipulável. Nos níveis altos, o manipulável deixa de estar aberto e vira dica |
-| **Manipuláveis simples, sem enfeite.** Objetos muito detalhados atrapalham o raciocínio | ●●○ McNeil et al. 2009; Kaminski, Sloutsky & Heckler 2008 | Blocos, fichas e ovos lisos, de uma cor só. O tema dinossauro fica no **cenário**, não nas peças de contar. Dinheiro realista só para **reconhecer** moedas e cédulas; nos cálculos, fichas simples com o valor escrito |
+| **Manipuláveis simples, sem enfeite.** Objetos muito detalhados atrapalham o raciocínio | ●●○ McNeil et al. 2009; Kaminski, Sloutsky & Heckler 2008 | Blocos, fichas e ovos sem desenho, de uma cor só. O tema dinossauro fica no **cenário**, não nas peças de contar. Dinheiro realista só para **reconhecer** moedas e cédulas; nos cálculos, fichas simples com o valor escrito |
 | **Reta numérica.** Ela aprende o tamanho relativo dos números. No 2º ano, muitas crianças ainda espremem os números grandes numa reta de 0 a 1000 | ●●● Siegler & Ramani 2008; Siegler & Opfer 2003; Booth & Siegler 2008; WWC 2021 rec. 4 | Mecânicas Ponte de Pedras, Saltos do Dino e **Estimar na Reta** (nova). O mapa do mundo é uma trilha numerada |
 | **Instrução explícita e linguagem matemática precisa** | ●●● WWC 2021 recs. 1–2 | Vocabulário fixo, sempre com as mesmas palavras (§7). Exemplos resolvidos antes de praticar sozinha |
 | **Problemas por esquema.** Ensinar a reconhecer o tipo de problema: total, mudança, comparação | ●●● WWC 2021 rec. 5 | Recado do Tico: ela monta o modelo de barras do tipo de problema. **Nunca** dar dica de palavra-chave ("ganhou = somar"), porque essa regra falha nos problemas de comparação (Karp, Bush & Dougherty 2014) |
@@ -217,6 +217,10 @@ As dicas **nunca terminam entregando a resposta**. Exemplo com 34 + 28:
 **Vocabulário fixo** (sempre as mesmas palavras, WWC 2021 rec. 2): unidade, dezena, centena, juntar, tirar, parcela,
 total, diferença, quantos a mais, quantos a menos, dobro, metade, triplo, terça parte, crescente, decrescente.
 Frases curtas, voz ativa. Os números sempre aparecem também em algarismos.
+
+**Sem duplo sentido.** Todo nome e toda fala precisam ser revisados contra piadas comuns no Brasil. Crianças percebem
+essas piadas, e colegas também. Evite, por exemplo, "saco", "pegar/segurar os ovos" e títulos com "ovos" (o jogo é
+"A Guardiã dos **Filhotes**"). Prefira "filhotes", "ninho", "pote" e "cesta". Na dúvida, troque a palavra.
 
 ## 8. Referências
 

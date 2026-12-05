@@ -27,7 +27,7 @@ O grafo de pré-requisitos fica em `content/skills.json` (formato em ARQUITETURA
 | EF02MA18 | Intervalos entre datas no calendário | 7 | `hatch-calendar` |
 | EF02MA19 | Duração com relógio digital (início e fim) | 7 | `digital-clock` |
 | EF02MA20 | Equivalência de moedas e cédulas do Real | 6 | `market-pay` |
-| EF02MA21 | Classificar eventos: impossível, pouco provável, muito provável | 8 | `egg-chance` |
+| EF02MA21 | Classificar eventos: impossível, pouco provável, muito provável | 8 | `chance-jar` |
 | EF02MA22 | Ler tabelas de dupla entrada e gráficos de colunas/barras | 8 | `bar-chart`, `two-way-table` |
 | EF02MA23 | Pesquisa com até 30 elementos: organizar em lista, tabela, gráfico | 8 | `bar-chart` (modo construir) |
 | (todas) | Análise do erro e explicação | todos | `tico-mistake` |
@@ -40,12 +40,12 @@ Toda mecânica define **5 níveis** como intervalos de parâmetros. O nível 1 t
 manipulável vira dica. Exemplos das trajetórias principais:
 
 ### Números (EF02MA01/04)
-1. Até 99, sem zero intermediário · 2. Até 99 com dezenas exatas (40, 70) · 3. Até 999 sem zero ·
-4. Até 999 **com zero** (305, 470) · 5. Decomposição não canônica (2 centenas + 14 dezenas + 3 unidades = 343)
+**N1** Até 99, sem zero intermediário · **N2** Até 99 com dezenas exatas (40, 70) · **N3** Até 999 sem zero ·
+**N4** Até 999 **com zero** (305, 470) · **N5** Decomposição não canônica (2 centenas + 14 dezenas + 3 unidades = 343)
 
 ### Adição e subtração (EF02MA05/06)
-1. Fatos até 10 · 2. Até 20 (completar 10: 8+5 = 8+2+3) · 3. Até 99 **sem** reagrupar ·
-4. Até 99 **com** reagrupar · 5. Até 999, parcela desconhecida (a + ? = b) e problemas de 2 passos
+**N1** Fatos até 10 · **N2** Até 20 (completar 10: 8+5 = 8+2+3) · **N3** Até 99 **sem** reagrupar ·
+**N4** Até 99 **com** reagrupar · **N5** Até 999, parcela desconhecida (a + ? = b) e problemas de 2 passos
 
 ### Significados nos problemas (EF02MA06)
 Os significados da BNCC se agrupam nos **três esquemas** de problema do WWC 2021 (rec. 5). Ela aprende a reconhecer o
@@ -61,19 +61,20 @@ Progressão: total e mudança com o resultado desconhecido → comparação → 
 dois passos. Em cada esquema ela também **elabora** problemas (`pose-for-tico`).
 
 ### Multiplicação (EF02MA07/08)
-1. Grupos de 2 com até 5 grupos, montando visualmente · 2. ×2 e ×5 · 3. ×3 e ×4 · 4. Dobro e metade até 20 ·
-5. Triplo e terça parte; problemas mistos
+**N1** Grupos de 2 com até 5 grupos, montando visualmente · **N2** ×2 e ×5 · **N3** ×3 e ×4 ·
+**N4** Dobro e metade até 20 · **N5** Triplo e terça parte; problemas mistos
 
 ### Sequências (EF02MA09–11)
-1. +1/−1 · 2. +2, +5, +10 · 3. Decrescentes · 4. Começando de número qualquer (37, 47, 57…) · 5. Recursivas simples (1, 2, 4, 8) e padrões ABC/ABB
+**N1** +1/−1 · **N2** +2, +5, +10 · **N3** Decrescentes · **N4** Começando de número qualquer (37, 47, 57…) ·
+**N5** Recursivas simples (1, 2, 4, 8) e padrões ABC/ABB
 
 ### Tempo (EF02MA18/19)
-1. Dias da semana (ontem/amanhã) · 2. Contar dias no mesmo mês · 3. Atravessar o fim do mês ·
-4. Relógio digital: hora cheia + duração · 5. Minutos de 5 em 5, atravessando a hora
+**N1** Dias da semana (ontem/amanhã) · **N2** Contar dias no mesmo mês · **N3** Atravessar o fim do mês ·
+**N4** Relógio digital: hora cheia + duração · **N5** Minutos de 5 em 5, atravessando a hora
 
 ### Dinheiro (EF02MA20)
-1. Reconhecer moedas e cédulas · 2. Pagar valor inteiro exato · 3. Equivalências (2 de R$ 1 = 1 de R$ 2) ·
-4. Pagar valores com centavos (R$ 7,50) · 5. Calcular o troco
+**N1** Reconhecer moedas e cédulas · **N2** Pagar valor inteiro exato · **N3** Equivalências (2 de R$ 1 = 1 de R$ 2) ·
+**N4** Pagar valores com centavos (R$ 7,50) · **N5** Calcular o troco
 
 ## 3. Erros comuns (biblioteca de diagnóstico)
 

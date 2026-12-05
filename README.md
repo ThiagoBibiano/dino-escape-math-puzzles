@@ -1,4 +1,4 @@
-# Dino Fuga — A Guardiã dos Ovos (nome provisório)
+# Dino Fuga — A Guardiã dos Filhotes (nome provisório)
 
 Jogo educativo de **escape room matemático** para uma criança do **2º ano do Ensino Fundamental** (7–8 anos),
 alinhado à **BNCC**, desenhado para um perfil de atenção com **indícios de TDAH** e com enigmas **à prova de chute**.
@@ -9,7 +9,21 @@ ficaram trancados em salas cheias de cadeados. Cada cadeado é um problema de ma
 
 ## Status
 
-Fase: **ideação concluída → próximo passo é o M0 (fundação técnica)**. Veja [docs/ROADMAP.md](docs/ROADMAP.md).
+Fase: **M0 (fundação técnica)**. O M0-1 está pronto. Veja [docs/ROADMAP.md](docs/ROADMAP.md).
+
+## Como rodar
+
+```bash
+nvm use                                 # Node 26 (definido em .nvmrc)
+npm install
+npx playwright install chromium firefox # navegadores dos testes E2E (só na primeira vez)
+npm run dev                             # abre o jogo em http://localhost:5173
+npm run check                           # typecheck + lint + testes de unidade
+npm run e2e                             # testes no perfil de tablet Android e de notebook
+```
+
+Para jogar no Android pela mesma rede Wi-Fi: `npm run dev -- --host` e abra no Chrome o endereço "Network" que
+aparecer no terminal (detalhes em [docs/ARQUITETURA.md §10](docs/ARQUITETURA.md)).
 
 ## Documentos (leia na ordem de que precisar, não todos)
 

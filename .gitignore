@@ -1,0 +1,21 @@
+# dependências e builds
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+.vite/
+
+# testes
+coverage/
+test-results/
+playwright-report/
+blob-report/
+playwright/.cache/
+
+# ferramentas de voz (Python)
+.venv/
+__pycache__/
+
+# sistema e logs
+*.log
+.DS_Store

@@ -9,6 +9,7 @@ Pronto do [AGENTS.md](../AGENTS.md).
 - 2026-12-04 — Ideação concluída (este conjunto de docs). Próximo: M0-1.
 - 2026-12-04 — Decidido: Android + notebook com palco escalado (ADR-010); voz feminina gerada com Kokoro `pf_dora` no MVP (ADR-009).
 - 2026-12-04 — Revisão pedagógica com fontes (PEDAGOGIA §9): bônus por persistência removido, pausa ativa de 2–3 min, alvo de acerto 80–85%, mecânicas `number-line-estimate` e `pose-for-tico` adicionadas ao catálogo.
+- 2026-12-04 — **M0-1 concluído** (branch `m0-1-fundacao`): Vite 8 + React 19 + TS 7 strict + Biome + Vitest + Playwright (tablet, notebook, Firefox no CI) + workflow de CI. Tudo verde localmente; o CI só roda depois que o repositório estiver no GitHub. Próximo: M0-2.
 
 ## M0 — Fundação técnica
 

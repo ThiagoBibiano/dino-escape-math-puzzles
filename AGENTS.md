@@ -33,6 +33,8 @@ validados por Zod. Detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 ## Convenções
 
 - Código, identificadores e nomes de arquivo em **inglês**. Conteúdo, UI, falas e documentação em **pt-BR**.
+- Nomes e falas **sem duplo sentido no português do Brasil** (ex.: nada de "saco" ou títulos com "ovos"); regra em
+  [docs/PEDAGOGIA.md §7](docs/PEDAGOGIA.md).
 - TypeScript `strict`, sem `any`. Funções puras em `generate`/`check` (sem DOM e sem `Math.random`; use o `rng` recebido).
 - Arquivos pequenos (até cerca de 200 linhas). Um módulo por pasta, com `index.ts` público.
 - Não leia arquivos binários nem a pasta `public/assets/**`. Para conferir assets, use `npm run validate:content`.
@@ -49,13 +51,17 @@ validados por Zod. Detalhes em [docs/ARQUITETURA.md](docs/ARQUITETURA.md).
 | Porta final | `exitDoor` | | Ninho (coleção) | `nest` |
 | Fala/narração | `line` / `voiceLine` | | Responsáveis | `parent` |
 
-## Comandos (criados no M0)
+## Comandos
 
-`npm run dev` · `npm test` · `npm run typecheck` · `npm run lint` · `npm run validate:content` · `npm run e2e` · `npm run new:mechanic <id>` · `npm run voice:manifest` · `npm run voice`
+Node 26 (`.nvmrc`; rode `nvm use` antes).
+
+- Já existem: `npm run dev` · `npm run check` (typecheck + lint + test) · `npm run lint:fix` · `npm run build` ·
+  `npm run e2e` (Firefox local só com `E2E_FIREFOX=1`; no CI roda sempre).
+- Chegam no M0: `npm run validate:content` · `npm run new:mechanic <id>` · `npm run voice:manifest` · `npm run voice`.
 
 ## Definição de Pronto (toda tarefa)
 
-- [ ] `typecheck`, `lint`, `test` e `validate:content` passam
+- [ ] `npm run check` passa (e `validate:content`, quando existir)
 - [ ] Mecânica nova: teste de propriedade com 500 sementes (instância válida, solucionável, `guessChance ≤ 0.05`)
 - [ ] Tela nova: screenshot no Playwright nos projetos `android-tablet` e `notebook`, conferida visualmente
 - [ ] Todo texto novo tem id de fala em `content/lines/pt-BR.json` e áudio gerado (`npm run voice`)

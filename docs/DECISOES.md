@@ -55,3 +55,11 @@ Nunca edite uma decisão antiga.
   Teclado completo no notebook. O Playwright testa os projetos `android-tablet` e `notebook`.
 - **Consequência:** um único layout para manter. Cada aparelho tem o seu save; o progresso passa de um para o outro
   por exportar e importar, até que se decida por uma sincronização.
+
+### ADR-011 — Ferramentas do M0-1: Node 26, Biome sem Markdown, Firefox E2E no CI
+- **Contexto:** o notebook tinha Node 18, que está fora de suporte. O Biome 2.6 também formata Markdown e alinha as
+  tabelas com espaços. O Firefox do Playwright exige NSS e libstdc++ mais novas que as do sistema (Lux 1).
+- **Decisão:** Node 26 LTS via nvm (`.nvmrc`). O Biome ignora `**/*.md` (o estilo dos documentos fica com o
+  `.markdownlint.json`). O smoke no Firefox roda sempre no CI e, localmente, só com `E2E_FIREFOX=1`.
+- **Consequência:** diffs de documentação curtos (agentes gastam menos tokens) e `npm run e2e` verde na máquina local.
+  Para testar o Firefox localmente, seria preciso uma distro mais nova ou um contêiner.
